@@ -1,0 +1,1201 @@
+ticket_id,text,module,root_cause,change_type,baseline_minutes
+INC000001,PO not printing because it is not released,MM,KB-MM-03,approval_required,126
+INC000002,no price coming in sales order for material MAT-61044,SD,KB-SD-01,master_data,72
+INC000003,"Expense posting ask sfor cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,38
+INC000004,"Sales order 15961806 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,78
+INC000005,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,466
+INC000006,"access denied when opening VL02N, need access urgently",SEC,KB-SEC-01,approval_required,124
+INC000007,unable to post invoice - period closed for company code 2000,FI,KB-FI-01,config_change,163
+INC000008,"purchase order stuck in approval, release stratgey pending",MM,KB-MM-03,approval_required,209
+INC000009,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,165
+INC000010,price not determined for customer C6545,SD,KB-SD-01,master_data,115
+INC000011,KI235 error when posting to GL 447635,CO,KB-CO-01,user_guidance,27
+INC000012,"credit limit exceeded for customer C6699, please release order",SD,KB-SD-02,approval_required,231
+INC000013,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,460
+INC000014,VA01 orde rincomplete - pricing error,SD,KB-SD-01,master_data,85
+INC000015,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,263
+INC000016,"Cannot post vendor invoice in FB60, says posting period 012 2026 is not open",FI,KB-FI-01,config_change,339
+INC000017,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,41
+INC000018,request to change vendor bank details,OTHER,NOVEL,novel,257
+INC000019,warehouseh andheld scanner not connecting,OTHER,NOVEL,novel,428
+INC000020,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,269
+INC000021,"access denied when opening MIGO, need access urgently",SEC,KB-SEC-01,approval_required,190
+INC000022,performance very slow in afternoon for all users,OTHER,NOVEL,novel,199
+INC000023,system shows dump screen and program terminated,BASIS,KB-BASIS-02,user_guidance,51
+INC000024,"access denied when opening MIGO, need access urgently",SEC,KB-SEC-01,approval_required,256
+INC000025,"access denied when opening VA01, need access urgently",SEC,KB-SEC-01,approval_required,242
+INC000026,"Sales order 11534071 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,88
+INC000027,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,93
+INC000028,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,31
+INC000029,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,171
+INC000030,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,31
+INC000031,"access denied when opening MIGO, need access urgently",SEC,KB-SEC-01,approval_required,142
+INC000032,Nightly background job Z_BILLING_1 cancelled,BASIS,KB-BASIS-01,user_guidance,60
+INC000033,"Sales order 11978256 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,140
+INC000034,"job Z_AGING_3 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,69
+INC000035,scheduled batch job did not run alst night,BASIS,KB-BASIS-01,user_guidance,31
+INC000036,"EDI order failed, application docmuent not posted",INT,KB-INT-01,user_guidance,55
+INC000037,"cant issue material MAT-21379 to production order, not enough stock error",MM,KB-MM-02,user_guidance,61
+INC000038,"Delivery not getting created, order1 1940902 blocked for credit",SD,KB-SD-02,approval_required,122
+INC000039,"Sales order 18265467 shows pricing error,m andatory condition PR00 missing",SD,KB-SD-01,master_data,117
+INC000040,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,41
+INC000041,no price coming in sales order for material MAT-52364,SD,KB-SD-01,master_data,124
+INC000042,"Sales order 15542723 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,147
+INC000043,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,53
+INC000044,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,162
+INC000045,"Delivery no tgetting created, order 18294261 blocked for credit",SD,KB-SD-02,approval_required,179
+INC000046,KI235 error when posting to GL 469961,CO,KB-CO-01,user_guidance,35
+INC000047,unable to post invoice - period closed for company code 3100,FI,KB-FI-01,config_change,158
+INC000048,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,69
+INC000049,"Cannot post vendor invoice in FB60, says posting period 005 2026 is not open",FI,KB-FI-01,config_change,201
+INC000050,request to change vendor bank details,OTHER,NOVEL,novel,446
+INC000051,scheduled batch job did not run last inght,BASIS,KB-BASIS-01,user_guidance,55
+INC000052,"jo bZ_STOCK_2 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,33
+INC000053,no price coming in sales orderf or material MAT-87925,SD,KB-SD-01,master_data,149
+INC000054,need new field added to purchsae requisition report,OTHER,NOVEL,novel,400
+INC000055,MIGO goods receipt fails: posting only possible in periods 2026/012 and 2026/009,MM,KB-MM-01,config_change,381
+INC000056,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,69
+INC000057,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,65
+INC000058,"Delivery not getting created, order 11231039 blocked for credit",SD,KB-SD-02,approval_required,261
+INC000059,price not detemrined for customer C1348,SD,KB-SD-01,master_data,95
+INC000060,MIGO goods receipt fails: posting only possible in periods 2026/008 and 2026/009,MM,KB-MM-01,config_change,369
+INC000061,"job Z_BILLING_6 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,45
+INC000062,exchange rate wrong on yetserday's documents,OTHER,NOVEL,novel,190
+INC000063,period not open error when psoting journal entry,FI,KB-FI-01,config_change,164
+INC000064,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,193
+INC000065,"PO 4500001994 not released, cannot send to vendor",MM,KB-MM-03,approval_required,198
+INC000066,"purchase order stuck in paproval, release strategy pending",MM,KB-MM-03,approval_required,210
+INC000067,price not determined for customer C1904,SD,KB-SD-01,master_data,116
+INC000068,"FB50 posting fails, fiscal period 006 not open",FI,KB-FI-01,config_change,225
+INC000069,"GR not posting, says MM period is closed",MM,KB-MM-01,config_change,344
+INC000070,PO not printing because it is not erleased,MM,KB-MM-03,approval_required,218
+INC000071,"PO 4500085049 not released, cannot send to vendor",MM,KB-MM-03,approval_required,237
+INC000072,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,277
+INC000073,no price coming in sales order for material MAT-56233,SD,KB-SD-01,master_data,92
+INC000074,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,258
+INC000075,"Sales order 18165267 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,106
+INC000076,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,45
+INC000077,Invoice not printed for billing doc 90055275,SD,KB-SD-03,user_guidance,51
+INC000078,"job Z_MRP_2 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,46
+INC000079,price not determined for customer C4144,SD,KB-SD-01,master_data,148
+INC000080,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,164
+INC000081,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,38
+INC000082,"Cannot post vendor invoice in FB60, says posting perio d009 2026 is not open",FI,KB-FI-01,config_change,214
+INC000083,period not open error when posting journal entry,FI,KB-FI-01,config_change,363
+INC000084,"credit limit exceeded for customer C1019, please release order",SD,KB-SD-02,approval_required,194
+INC000085,"access denied when opening MIGO, need access urgently",SEC,KB-SEC-01,approval_required,212
+INC000086,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,33
+INC000087,You are not authorized to use transaction FB60,SEC,KB-SEC-01,approval_required,258
+INC000088,PO not printing because iti s not released,MM,KB-MM-03,approval_required,108
+INC000089,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,39
+INC000090,"Delivery not getting created, order 17089144 blocked for credit",SD,KB-SD-02,approval_required,236
+INC000091,Invoice not printed for billnig doc 90071328,SD,KB-SD-03,user_guidance,69
+INC000092,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,68
+INC000093,PO not printing because it is not released,MM,KB-MM-03,approval_required,122
+INC000094,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,57
+INC000095,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,214
+INC000096,authorization check failed for palnt 1000,SEC,KB-SEC-01,approval_required,167
+INC000097,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,52
+INC000098,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,53
+INC000099,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,28
+INC000100,"IDoc in status 51, customer odrer from EDI not created",INT,KB-INT-01,user_guidance,66
+INC000101,unable to post invoice - period closed for company code 2000,FI,KB-FI-01,config_change,146
+INC000102,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,37
+INC000103,"EDIo rder failed, application document not posted",INT,KB-INT-01,user_guidance,39
+INC000104,"Delivery not getting created, order 10283695 blocked for credit",SD,KB-SD-02,approval_required,222
+INC000105,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,61
+INC000106,"IDoc in status 51, customer order from EDI not cerated",INT,KB-INT-01,user_guidance,30
+INC000107,VA01 order incompleet - pricing error,SD,KB-SD-01,master_data,126
+INC000108,"job Z_AGING4_ failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,32
+INC000109,PO not printing becausei t is not released,MM,KB-MM-03,approval_required,210
+INC000110,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,369
+INC000111,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,58
+INC000112,"PO 4500087434 not released, cannot send to vendor",MM,KB-MM-03,approval_required,276
+INC000113,authorization check failed for plant 2000,SEC,KB-SEC-01,approval_required,229
+INC000114,stock shows in MMBE but goods sisue says deficit,MM,KB-MM-02,user_guidance,48
+INC000115,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,65
+INC000116,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,57
+INC000117,scheduled batch job did not run lastn ight,BASIS,KB-BASIS-01,user_guidance,68
+INC000118,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,72
+INC000119,"access denied when opening VL02N, need access urgently",SEC,KB-SEC-01,approval_required,115
+INC000120,Nightly background job Z_AGING_7 cnacelled,BASIS,KB-BASIS-01,user_guidance,59
+INC000121,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,27
+INC000122,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,57
+INC000123,"job Z_AGING_1 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,37
+INC000124,price not determined for customer C5362,SD,KB-SD-01,master_data,184
+INC000125,Nightly background job Z_AGING_3 cancelled,BASIS,KB-BASIS-01,user_guidance,70
+INC000126,"job Z_STOCK_6 failed in SM37, reprots not generated",BASIS,KB-BASIS-01,user_guidance,39
+INC000127,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,64
+INC000128,"cant issue mateiral MAT-15845 to production order, not enough stock error",MM,KB-MM-02,user_guidance,52
+INC000129,unable to post invoice - period closed for company code 1000,FI,KB-FI-01,config_change,164
+INC000130,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,53
+INC000131,"cannot post goods movement, period error M7053",MM,KB-MM-01,config_change,357
+INC000132,"access denied when opening VL02N, need access urgently",SEC,KB-SEC-01,approval_required,219
+INC000133,F5702 blaance not zero when posting,FI,KB-FI-02,user_guidance,53
+INC000134,request to change vendor bank details,OTHER,NOVEL,novel,238
+INC000135,performance very slow in afternoon for all suers,OTHER,NOVEL,novel,312
+INC000136,You are not authorized to use trnasaction VL02N,SEC,KB-SEC-01,approval_required,217
+INC000137,request to change vendor bank details,OTHER,NOVEL,novel,317
+INC000138,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,69
+INC000139,price not determined for customer C2184,SD,KB-SD-01,master_data,172
+INC000140,unable to post invoice - period closed for company code 1000,FI,KB-FI-01,config_change,285
+INC000141,"cant issue material MAT-16281 to productino order, not enough stock error",MM,KB-MM-02,user_guidance,34
+INC000142,MIGO goods receipt fails: posting only possibel in periods 2026/010 and 2026/002,MM,KB-MM-01,config_change,171
+INC000143,cost centre missing error on journal etnry,CO,KB-CO-01,user_guidance,44
+INC000144,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,31
+INC000145,no price coming in sales order for material MAT-96545,SD,KB-SD-01,master_data,185
+INC000146,"credit limit exceeded for customer C5183, please release order",SD,KB-SD-02,approval_required,192
+INC000147,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,354
+INC000148,authorization check failed for plant 2000,SEC,KB-SEC-01,approval_required,163
+INC000149,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,38
+INC000150,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,476
+INC000151,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,68
+INC000152,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,113
+INC000153,"job Z_AIGNG_9 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,45
+INC000154,PO not printing because it is not released,MM,KB-MM-03,approval_required,236
+INC000155,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,412
+INC000156,authorization check failed for plant 2000,SEC,KB-SEC-01,approval_required,172
+INC000157,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,46
+INC000158,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,47
+INC000159,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,285
+INC000160,price not determined for customer C5347,SD,KB-SD-01,master_data,165
+INC000161,unable to post invoice - period closed for company code 2000,FI,KB-FI-01,config_change,263
+INC000162,"access denied when opening MIGO, need access urgently",SEC,KB-SEC-01,approval_required,135
+INC000163,MIGOg oods receipt fails: posting only possible in periods 2026/012 and 2026/001,MM,KB-MM-01,config_change,185
+INC000164,You are not authorized to use transaction VL02N,SEC,KB-SEC-01,approval_required,125
+INC000165,MIGO 261 errro deficit of stock in storage location RM01,MM,KB-MM-02,user_guidance,32
+INC000166,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,222
+INC000167,"debit and credit nto matching, cannot post document",FI,KB-FI-02,user_guidance,54
+INC000168,"EDI order failed, applciation document not posted",INT,KB-INT-01,user_guidance,64
+INC000169,"Cannot post vendor invoice in FB60, says posting period 006 2026 is not open",FI,KB-FI-01,config_change,203
+INC000170,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,55
+INC000171,unable to opst invoice - period closed for company code 3100,FI,KB-FI-01,config_change,275
+INC000172,"FB50 posting fails, fiscal period 005 not open",FI,KB-FI-01,config_change,157
+INC000173,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,433
+INC000174,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,38
+INC000175,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,28
+INC000176,"FB50 posting fails, fiscal period 006 not open",FI,KB-FI-01,config_change,297
+INC000177,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,46
+INC000178,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,207
+INC000179,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,125
+INC000180,"Delivery not getting created, order 10843784 blocked for credit",SD,KB-SD-02,approval_required,273
+INC000181,You are not authorized to use transaction VA01,SEC,KB-SEC-01,approval_required,219
+INC000182,KI235 error when potsing to GL 485334,CO,KB-CO-01,user_guidance,46
+INC000183,"crdeit limit exceeded for customer C2057, please release order",SD,KB-SD-02,approval_required,220
+INC000184,You are not authorized to use transaction FB60,SEC,KB-SEC-01,approval_required,127
+INC000185,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,179
+INC000186,authroization check failed for plant 1000,SEC,KB-SEC-01,approval_required,171
+INC000187,"FB50 posting fails, fiscla period 002 not open",FI,KB-FI-01,config_change,163
+INC000188,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,346
+INC000189,PO not printing because it i snot released,MM,KB-MM-03,approval_required,154
+INC000190,"GR not posting, says MM period is closed",MM,KB-MM-01,config_change,154
+INC000191,"cant issue material MAT-14997 to production order, not enough stock error",MM,KB-MM-02,user_guidance,31
+INC000192,warehouse handheld scanner notc onnecting,OTHER,NOVEL,novel,367
+INC000193,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,155
+INC000194,You are not authorized to use transaction FB60,SEC,KB-SEC-01,approval_required,252
+INC000195,"access denied when opening MIGO, need access urgently",SEC,KB-SEC-01,approval_required,148
+INC000196,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,112
+INC000197,MIGO2 61 error deficit of stock in storage location 0001,MM,KB-MM-02,user_guidance,68
+INC000198,period not open error when posting journal entry,FI,KB-FI-01,config_change,323
+INC000199,PO nto printing because it is not released,MM,KB-MM-03,approval_required,213
+INC000200,You are not authorized to use transaction ME21N,SEC,KB-SEC-01,approval_required,221
+INC000201,"access denied when opening VL02N, need access urgently",SEC,KB-SEC-01,approval_required,198
+INC000202,"access denied when opening VL02N, need access urgently",SEC,KB-SEC-01,approval_required,145
+INC000203,"Cannot post vendor invoice in FB60, says posting period 007 2026 is not open",FI,KB-FI-01,config_change,298
+INC000204,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,38
+INC000205,"Exepnse posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,51
+INC000206,need new field added to purchase requisition report,OTHER,NOVEL,novel,381
+INC000207,"Journal entry won't save, balance in transaction currenyc error",FI,KB-FI-02,user_guidance,66
+INC000208,Goods issue failing - deficit of unrestricted use stock for material MAT-84723,MM,KB-MM-02,user_guidance,47
+INC000209,authorization check failed for plant 1000,SEC,KB-SEC-01,approval_required,163
+INC000210,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,319
+INC000211,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,56
+INC000212,"IDoc in status 51, customero rder from EDI not created",INT,KB-INT-01,user_guidance,31
+INC000213,F5702 balacne not zero when posting,FI,KB-FI-02,user_guidance,47
+INC000214,runtim eerror ABAP dump in custom report Z_MRP_8,BASIS,KB-BASIS-02,user_guidance,44
+INC000215,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,216
+INC000216,need new field added to purchase requisition report,OTHER,NOVEL,novel,309
+INC000217,authorization check failed for plant 2000,SEC,KB-SEC-01,approval_required,113
+INC000218,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,54
+INC000219,"access denied when opening VL02N, need access urgently",SEC,KB-SEC-01,approval_required,259
+INC000220,system shows dump screen and program terminated,BASIS,KB-BASIS-02,user_guidance,44
+INC000221,You are not authorized to use transaction FB60,SEC,KB-SEC-01,approval_required,173
+INC000222,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,223
+INC000223,"FB50 posting fails, fiscal period 002 nto open",FI,KB-FI-01,config_change,267
+INC000224,Nightly background job Z_STOCK_1 cancelled,BASIS,KB-BASIS-01,user_guidance,41
+INC000225,KI235 error when posting to GL 470766,CO,KB-CO-01,user_guidance,43
+INC000226,MIGO goods receipt fails: posting only possible in periods 2026/005 and 2026/003,MM,KB-MM-01,config_change,150
+INC000227,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,59
+INC000228,MIGO 26 1error deficit of stock in storage location 0001,MM,KB-MM-02,user_guidance,52
+INC000229,"Sales order 10003919 shows pricing error, mandatroy condition PR00 missing",SD,KB-SD-01,master_data,126
+INC000230,KI235 error when posting to GL 423163,CO,KB-CO-01,user_guidance,36
+INC000231,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,222
+INC000232,"FB50 posting fails, fiscal period 004 not open",FI,KB-FI-01,config_change,153
+INC000233,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,34
+INC000234,"cant issue material MAT-71995 to production order, not enough stock error",MM,KB-MM-02,user_guidance,69
+INC000235,request to change vendor bank details,OTHER,NOVEL,novel,183
+INC000236,request to change vendor bank details,OTHER,NOVEL,novel,311
+INC000237,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,70
+INC000238,Fiori launchpad itle missing after upgrade,OTHER,NOVEL,novel,341
+INC000239,customer did not receive invoice email,SD,KB-SD-03,user_guidance,51
+INC000240,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,58
+INC000241,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,55
+INC000242,performance very slow in afternoon for all users,OTHER,NOVEL,novel,205
+INC000243,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,233
+INC000244,"access denied when opening MIGO, need access urgently",SEC,KB-SEC-01,approval_required,258
+INC000245,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,292
+INC000246,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,246
+INC000247,"PO 4500041047 not released, cannot send to vendor",MM,KB-MM-03,approval_required,130
+INC000248,Invoice not printed for billing doc 90010886,SD,KB-SD-03,user_guidance,55
+INC000249,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,69
+INC000250,authorization check failed for plant 1000,SEC,KB-SEC-01,approval_required,123
+INC000251,PO not printing because it is not released,MM,KB-MM-03,approval_required,215
+INC000252,You are not authorized to ues transaction VL02N,SEC,KB-SEC-01,approval_required,235
+INC000253,unable to post invoice - period closed for company code 2000,FI,KB-FI-01,config_change,307
+INC000254,"cannot post goods movement, period error M7053",MM,KB-MM-01,config_change,290
+INC000255,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,220
+INC000256,Nightly background jo bZ_BILLING_3 cancelled,BASIS,KB-BASIS-01,user_guidance,44
+INC000257,"Delivery not getting created, order 13217426 blocked for creidt",SD,KB-SD-02,approval_required,165
+INC000258,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,391
+INC000259,"Sales order 18741959 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,80
+INC000260,MIGO goods receipt fails: posting only possible in periods 2026/001 and 2026/011,MM,KB-MM-01,config_change,340
+INC000261,"cant issue material MAT-77384 to production order, not enoguh stock error",MM,KB-MM-02,user_guidance,61
+INC000262,"cannot post goods movement, period error M7053",MM,KB-MM-01,config_change,338
+INC000263,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,65
+INC000264,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,62
+INC000265,"FB50 positng fails, fiscal period 004 not open",FI,KB-FI-01,config_change,160
+INC000266,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,275
+INC000267,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,362
+INC000268,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,53
+INC000269,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,39
+INC000270,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,124
+INC000271,"cannot post goods movement, period error M7053",MM,KB-MM-01,config_change,323
+INC000272,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,56
+INC000273,interface error: inbound orders not positng,INT,KB-INT-01,user_guidance,71
+INC000274,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,63
+INC000275,You are not authorized to use transaction MIGO,SEC,KB-SEC-01,approval_required,162
+INC000276,"access denied when opening FB60, need access urgently",SEC,KB-SEC-01,approval_required,238
+INC000277,ecxhange rate wrong on yesterday's documents,OTHER,NOVEL,novel,458
+INC000278,"cannot post goods movement, period reror M7053",MM,KB-MM-01,config_change,335
+INC000279,"Sales order 11497318 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,138
+INC000280,"FB50 posting fails, fiscal period 060 not open",FI,KB-FI-01,config_change,218
+INC000281,performance very slow in afternoon for all users,OTHER,NOVEL,novel,192
+INC000282,"cant issue materila MAT-12822 to production order, not enough stock error",MM,KB-MM-02,user_guidance,34
+INC000283,Yo uare not authorized to use transaction VL02N,SEC,KB-SEC-01,approval_required,195
+INC000284,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,122
+INC000285,"Delivery not getting created, order 10270288 blocked for credit",SD,KB-SD-02,approval_required,141
+INC000286,Goods issue failing - deficit ofu nrestricted use stock for material MAT-30564,MM,KB-MM-02,user_guidance,41
+INC000287,"Sales order 14050342 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,112
+INC000288,"EDI oredr failed, application document not posted",INT,KB-INT-01,user_guidance,27
+INC000289,MIGO goods receiptf ails: posting only possible in periods 2026/010 and 2026/009,MM,KB-MM-01,config_change,249
+INC000290,"credit limit exceeded for customer C8271, please release order",SD,KB-SD-02,approval_required,181
+INC000291,authorization check failed for plant 1000,SEC,KB-SEC-01,approval_required,244
+INC000292,interface error: inbound order snot posting,INT,KB-INT-01,user_guidance,60
+INC000293,cost centre missing erorr on journal entry,CO,KB-CO-01,user_guidance,36
+INC000294,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,186
+INC000295,"Canont post vendor invoice in FB60, says posting period 008 2026 is not open",FI,KB-FI-01,config_change,262
+INC000296,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,56
+INC000297,request to change vendor bank details,OTHER,NOVEL,novel,320
+INC000298,"access denied when opening VA01, need access urgently",SEC,KB-SEC-01,approval_required,155
+INC000299,"PO 4500064481 not released, cannot send to vendor",MM,KB-MM-03,approval_required,222
+INC000300,price not determined for customer C1893,SD,KB-SD-01,master_data,72
+INC000301,"cant issue material MAT-89896 to production order, not enough stock error",MM,KB-MM-02,user_guidance,55
+INC000302,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,43
+INC000303,PO not printing because it is not released,MM,KB-MM-03,approval_required,145
+INC000304,authorization check failed for plant 1000,SEC,KB-SEC-01,approval_required,136
+INC000305,Getting short dump when saving document,BASIS,KB-BASIS-02,user_guidance,67
+INC000306,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,54
+INC000307,"credit limit exceeded for customerC 5323, please release order",SD,KB-SD-02,approval_required,251
+INC000308,request to change vendor bank details,OTHER,NOVEL,novel,237
+INC000309,no prcie coming in sales order for material MAT-51222,SD,KB-SD-01,master_data,140
+INC000310,You are not authorized to use transaction FB60,SEC,KB-SEC-01,approval_required,223
+INC000311,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,61
+INC000312,performance very slow in afternoon for all users,OTHER,NOVEL,novel,390
+INC000313,no price coming in sales order for material MAT-64944,SD,KB-SD-01,master_data,162
+INC000314,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,68
+INC000315,"FB50 posting fails, fiscal period 011 not open",FI,KB-FI-01,config_change,287
+INC000316,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,58
+INC000317,"cant issue material MAT-86416 to production order, not enough stock error",MM,KB-MM-02,user_guidance,39
+INC000318,"Cannot post vendor invoice in FB60, says posting period 012 2026 is not open",FI,KB-FI-01,config_change,197
+INC000319,"FB50 posting fails, fiscal period 002 not open",FI,KB-FI-01,config_change,216
+INC000320,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,139
+INC000321,KI235 error when posting to GL 495381,CO,KB-CO-01,user_guidance,70
+INC000322,"Sales order 13857292 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,165
+INC000323,unable to post invoice - period closed for company code 1000,FI,KB-FI-01,config_change,260
+INC000324,"FB50 posting fails, fiscal period 001 not open",FI,KB-FI-01,config_change,192
+INC000325,"access denied when opening ME21N, need access urgently",SEC,KB-SEC-01,approval_required,266
+INC000326,Goods issue failing - deficit of unrestricted use stock for material MAT-13592,MM,KB-MM-02,user_guidance,29
+INC000327,"Sales order 17741946 shows pircing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,173
+INC000328,"cant issue material MAT-83217 to production order, not enoughs tock error",MM,KB-MM-02,user_guidance,40
+INC000329,need new field added to purchase requisition report,OTHER,NOVEL,novel,449
+INC000330,Nightly background job Z_BILLING_1 cancelled,BASIS,KB-BASIS-01,user_guidance,46
+INC000331,KI235 error when posting to GL 427257,CO,KB-CO-01,user_guidance,71
+INC000332,price not determined forc ustomer C1958,SD,KB-SD-01,master_data,111
+INC000333,runtime error ABAP dump in custom report Z_STOCK_8,BASIS,KB-BASIS-02,user_guidance,34
+INC000334,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,147
+INC000335,need new field added to purchase requisition report,OTHER,NOVEL,novel,190
+INC000336,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,65
+INC000337,authorization chcek failed for plant 2000,SEC,KB-SEC-01,approval_required,246
+INC000338,"cant issue material MAT-97429 to production order, not enough stock error",MM,KB-MM-02,user_guidance,61
+INC000339,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,40
+INC000340,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,70
+INC000341,"access denied when opening ME21N, need access urgently",SEC,KB-SEC-01,approval_required,225
+INC000342,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,31
+INC000343,"FB50 posting fails, fiscal period 004 not open",FI,KB-FI-01,config_change,358
+INC000344,You are not authorized to use transaction MIGO,SEC,KB-SEC-01,approval_required,274
+INC000345,price not determined for customer C4627,SD,KB-SD-01,master_data,119
+INC000346,period not open error when posting journal entry,FI,KB-FI-01,config_change,257
+INC000347,cost centre missing error on jorunal entry,CO,KB-CO-01,user_guidance,59
+INC000348,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,264
+INC000349,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,246
+INC000350,Nightly backgroudn job Z_BILLING_1 cancelled,BASIS,KB-BASIS-01,user_guidance,36
+INC000351,price not determined for customer C2774,SD,KB-SD-01,master_data,145
+INC000352,Invoice not printed for billing doc 90008743,SD,KB-SD-03,user_guidance,61
+INC000353,interface error: inobund orders not posting,INT,KB-INT-01,user_guidance,28
+INC000354,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,71
+INC000355,"purchase order stuck ni approval, release strategy pending",MM,KB-MM-03,approval_required,159
+INC000356,"cannot post goods movement, period error M7053",MM,KB-MM-01,config_change,369
+INC000357,cost centre missing error on jounral entry,CO,KB-CO-01,user_guidance,65
+INC000358,"Cannot post vendor invoice in FB60, says posting period 002 2026 is not open",FI,KB-FI-01,config_change,282
+INC000359,You aer not authorized to use transaction VA01,SEC,KB-SEC-01,approval_required,254
+INC000360,unable to post invoice - period closed for company code 1000,FI,KB-FI-01,config_change,217
+INC000361,price not determined for customer C6585,SD,KB-SD-01,master_data,163
+INC000362,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,48
+INC000363,"Delivery not getting created, order 15271475 blocked for credit",SD,KB-SD-02,approval_required,191
+INC000364,customer did not receive invoice email,SD,KB-SD-03,user_guidance,64
+INC000365,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,204
+INC000366,PO not printing because it is not released,MM,KB-MM-03,approval_required,124
+INC000367,"credit limit exceeded for customer C4921, please release order",SD,KB-SD-02,approval_required,192
+INC000368,"Delivery not getting created, order 13197116 blocked for credit",SD,KB-SD-02,approval_required,183
+INC000369,"Delivery not getting created, order 1513691 6blocked for credit",SD,KB-SD-02,approval_required,203
+INC000370,Goods issue failing - deficit of unrestricted use stock for material MAT-54026,MM,KB-MM-02,user_guidance,32
+INC000371,"cannot post goods movement, period error M7053",MM,KB-MM-01,config_change,267
+INC000372,Invoice not printed for billnig doc 90037806,SD,KB-SD-03,user_guidance,71
+INC000373,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,66
+INC000374,authorization check failed for plant 1000,SEC,KB-SEC-01,approval_required,134
+INC000375,request to change vendor bank details,OTHER,NOVEL,novel,370
+INC000376,"Sales order 17014305 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,119
+INC000377,warehouse handhedl scanner not connecting,OTHER,NOVEL,novel,195
+INC000378,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,38
+INC000379,"crdeit limit exceeded for customer C2880, please release order",SD,KB-SD-02,approval_required,134
+INC000380,You are not authorized to use transaction VL02N,SEC,KB-SEC-01,approval_required,170
+INC000381,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,47
+INC000382,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,200
+INC000383,shceduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,68
+INC000384,period not open error when posting journal entry,FI,KB-FI-01,config_change,197
+INC000385,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,127
+INC000386,"job Z_BILLING_9 failde in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,44
+INC000387,"access denied when opening VL02N, need access urgently",SEC,KB-SEC-01,approval_required,126
+INC000388,unable to post invoice - period closed for company code 3100,FI,KB-FI-01,config_change,246
+INC000389,"Sales order 10680164 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,83
+INC000390,"job Z_MRP_9 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,51
+INC000391,no price coming in sales order for material MAT-53186,SD,KB-SD-01,master_data,170
+INC000392,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,154
+INC000393,MIGO 261 erro rdeficit of stock in storage location 0001,MM,KB-MM-02,user_guidance,41
+INC000394,scheduled batc hjob did not run last night,BASIS,KB-BASIS-01,user_guidance,52
+INC000395,Nightly background job Z_BILLING_4 cancelled,BASIS,KB-BASIS-01,user_guidance,67
+INC000396,no price coming in sales order for material MAT-26770,SD,KB-SD-01,master_data,144
+INC000397,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,130
+INC000398,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,58
+INC000399,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,116
+INC000400,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,268
+INC000401,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,124
+INC000402,"job Z_BILLING_2 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,67
+INC000403,system shows dump screen and program terminated,BASIS,KB-BASIS-02,user_guidance,68
+INC000404,"credit limit exceeded for customer C9363, please release order",SD,KB-SD-02,approval_required,239
+INC000405,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,334
+INC000406,no price coming in sales order for material MAT-13245,SD,KB-SD-01,master_data,161
+INC000407,F5702 balance not zer owhen posting,FI,KB-FI-02,user_guidance,37
+INC000408,cost centre missing error on journla entry,CO,KB-CO-01,user_guidance,60
+INC000409,"access denied when opening VA01, need access urgently",SEC,KB-SEC-01,approval_required,210
+INC000410,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,32
+INC000411,no price coming in sales order for material MAT-53674,SD,KB-SD-01,master_data,106
+INC000412,"access denied when opening VA01, need access urgently",SEC,KB-SEC-01,approval_required,156
+INC000413,performance veyr slow in afternoon for all users,OTHER,NOVEL,novel,351
+INC000414,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,49
+INC000415,"job Z_MRP_2 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,34
+INC000416,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,29
+INC000417,"Expense psoting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,66
+INC000418,You are not authorized to use transaction MIGO,SEC,KB-SEC-01,approval_required,237
+INC000419,need new field added to purchase requisition report,OTHER,NOVEL,novel,315
+INC000420,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,57
+INC000421,MIGO 261 error deficit of stock in storage location 0001,MM,KB-MM-02,user_guidance,28
+INC000422,Getting short dump when saving document,BASIS,KB-BASIS-02,user_guidance,56
+INC000423,Goods issue failing - deficit of unrestricted use stock for material MAT-99731,MM,KB-MM-02,user_guidance,52
+INC000424,"PO 4500025514 not released, cannot send to vendor",MM,KB-MM-03,approval_required,184
+INC000425,Getting short dump when saving document,BASIS,KB-BASIS-02,user_guidance,48
+INC000426,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,47
+INC000427,performance very slow in afternoon for all users,OTHER,NOVEL,novel,476
+INC000428,"Cannot post vendor invoice in FB60, says posting period 001 2026 is not open",FI,KB-FI-01,config_change,177
+INC000429,performance very slow in afternoon for all users,OTHER,NOVEL,novel,295
+INC000430,You are not authorized to use transaction ME21N,SEC,KB-SEC-01,approval_required,229
+INC000431,authorization check failed for plant 2000,SEC,KB-SEC-01,approval_required,192
+INC000432,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,217
+INC000433,"Delivery not getting created, order 19002791 blocked for credit",SD,KB-SD-02,approval_required,270
+INC000434,Goods issue failing - deficit of unrestricted use stock for material MAT-78709,MM,KB-MM-02,user_guidance,50
+INC000435,MIGO goods receipt fails: posting only possible in periods 2026/011 and 2026/010,MM,KB-MM-01,config_change,365
+INC000436,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,43
+INC000437,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,58
+INC000438,price not determined for customer C6564,SD,KB-SD-01,master_data,183
+INC000439,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,37
+INC000440,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,41
+INC000441,request to change vendor bank details,OTHER,NOVEL,novel,304
+INC000442,request to change vendor bank details,OTHER,NOVEL,novel,449
+INC000443,need new field added to purchase requisition report,OTHER,NOVEL,novel,394
+INC000444,KI235 error when postingt o GL 499248,CO,KB-CO-01,user_guidance,49
+INC000445,Goods issue failing - deficit of unrestricted use stock for material MAT-13652,MM,KB-MM-02,user_guidance,32
+INC000446,"no authorizatoin error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,248
+INC000447,"GR not posting, says MM period is closed",MM,KB-MM-01,config_change,266
+INC000448,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,71
+INC000449,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,43
+INC000450,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,186
+INC000451,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,62
+INC000452,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,61
+INC000453,period not open erorr when posting journal entry,FI,KB-FI-01,config_change,291
+INC000454,"no authorization reror, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,117
+INC000455,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,120
+INC000456,MIGO 261 error deficit of stock in storage locaiton RM01,MM,KB-MM-02,user_guidance,35
+INC000457,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,38
+INC000458,"PO 4500028362 not release,d cannot send to vendor",MM,KB-MM-03,approval_required,237
+INC000459,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,164
+INC000460,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,265
+INC000461,"Journal entry won't save, balance i ntransaction currency error",FI,KB-FI-02,user_guidance,40
+INC000462,"Delivery not getting created, order 18538087 blocked for credit",SD,KB-SD-02,approval_required,247
+INC000463,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,116
+INC000464,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,37
+INC000465,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,155
+INC000466,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,461
+INC000467,"FB50 posting fails, fiscal period 011 not open",FI,KB-FI-01,config_change,279
+INC000468,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,31
+INC000469,You are not authorized t ouse transaction FB60,SEC,KB-SEC-01,approval_required,110
+INC000470,period not open error when posting journal entry,FI,KB-FI-01,config_change,328
+INC000471,PO not printing because it is not released,MM,KB-MM-03,approval_required,194
+INC000472,"Cannot post vendro invoice in FB60, says posting period 001 2026 is not open",FI,KB-FI-01,config_change,291
+INC000473,Goods issue failing - deficit of unrestricted use stock for material MAT-42472,MM,KB-MM-02,user_guidance,49
+INC000474,price not detemrined for customer C9953,SD,KB-SD-01,master_data,141
+INC000475,"Cannot post vendor invoice in FB60, says posting period 012 2026 is not open",FI,KB-FI-01,config_change,317
+INC000476,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,48
+INC000477,unable to post invoice - period closed for company code 2000,FI,KB-FI-01,config_change,372
+INC000478,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,40
+INC000479,"Cannot post vendor invoice in FB60, says posting period 100 2026 is not open",FI,KB-FI-01,config_change,291
+INC000480,need new field added to purchase requisition report,OTHER,NOVEL,novel,440
+INC000481,MIGO 261 error deficit of stock in storage location RM01,MM,KB-MM-02,user_guidance,45
+INC000482,"access denied when opening MIGO, need access urgently",SEC,KB-SEC-01,approval_required,262
+INC000483,"Sales order 12538356 shows pricing error, amndatory condition PR00 missing",SD,KB-SD-01,master_data,74
+INC000484,Fiori launchpad tile missing afteru pgrade,OTHER,NOVEL,novel,356
+INC000485,"PO 4500002212 not released, cannot send to vendor",MM,KB-MM-03,approval_required,206
+INC000486,"Cannot post vendor invoice in FB60, says posting period 005 2026 is not open",FI,KB-FI-01,config_change,352
+INC000487,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,217
+INC000488,"PO 4500040602 not released, cannot send to vendor",MM,KB-MM-03,approval_required,164
+INC000489,You are not authorized to use transaction FB60,SEC,KB-SEC-01,approval_required,220
+INC000490,"order on credit hold, ugrent shipment today",SD,KB-SD-02,approval_required,193
+INC000491,KI235 error when posting to GL 476235,CO,KB-CO-01,user_guidance,29
+INC000492,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,56
+INC000493,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,27
+INC000494,"Delivery not getting created, order 16401049 blocked for credit",SD,KB-SD-02,approval_required,222
+INC000495,"purchase order tsuck in approval, release strategy pending",MM,KB-MM-03,approval_required,182
+INC000496,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,66
+INC000497,You are not authorized to use transaction FB60,SEC,KB-SEC-01,approval_required,215
+INC000498,no price coming in sales order for material MAT-36324,SD,KB-SD-01,master_data,92
+INC000499,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,67
+INC000500,request to change vendor bank details,OTHER,NOVEL,novel,207
+INC000501,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,36
+INC000502,performance very slow in afternoon for all users,OTHER,NOVEL,novel,436
+INC000503,"job Z_AGING_1 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,67
+INC000504,"Delivery not getting created, order 11361929 blocked for credit",SD,KB-SD-02,approval_required,196
+INC000505,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,49
+INC000506,You are not authorized to use transaction VL02N,SEC,KB-SEC-01,approval_required,137
+INC000507,Getting short dump when saving document,BASIS,KB-BASIS-02,user_guidance,44
+INC000508,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,398
+INC000509,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,64
+INC000510,unable to post invoice - period closed for company code 1000,FI,KB-FI-01,config_change,284
+INC000511,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,352
+INC000512,"Sales order 17615894 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,125
+INC000513,authorization check failed for plant 1000,SEC,KB-SEC-01,approval_required,121
+INC000514,need new field added to purchase requisition report,OTHER,NOVEL,novel,259
+INC000515,"cant issue material MAT-61350 to production order, not enough stock error",MM,KB-MM-02,user_guidance,33
+INC000516,Nightl ybackground job Z_MRP_2 cancelled,BASIS,KB-BASIS-01,user_guidance,27
+INC000517,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,63
+INC000518,"Cannot post vendor invoice in FB60, says posting period 010 2026i s not open",FI,KB-FI-01,config_change,199
+INC000519,"credit limit exceeded for customer C2676, please release order",SD,KB-SD-02,approval_required,147
+INC000520,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,63
+INC000521,no price coming in sales order for material MAT-54029,SD,KB-SD-01,master_data,116
+INC000522,"credit limit exceeded for customer C7023, please release order",SD,KB-SD-02,approval_required,221
+INC000523,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,51
+INC000524,need new field added to purchase requisition report,OTHER,NOVEL,novel,271
+INC000525,"access denied when opening MIGO, need accses urgently",SEC,KB-SEC-01,approval_required,155
+INC000526,"Cannot post vendor invoice in FB60, says posting period 012 2026 is not open",FI,KB-FI-01,config_change,356
+INC000527,"cant issue material MAT-96457 to production order, not enough stock error",MM,KB-MM-02,user_guidance,41
+INC000528,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,38
+INC000529,performance veyr slow in afternoon for all users,OTHER,NOVEL,novel,228
+INC000530,"order on credit hold, urgent shipmnet today",SD,KB-SD-02,approval_required,246
+INC000531,"credit limit execeded for customer C2026, please release order",SD,KB-SD-02,approval_required,157
+INC000532,"FB50 posting fails, fiscal period 008 not open",FI,KB-FI-01,config_change,280
+INC000533,"cant issue material MAT-47491 to production order, not enough stock reror",MM,KB-MM-02,user_guidance,54
+INC000534,system shows dump screen and program terminated,BASIS,KB-BASIS-02,user_guidance,43
+INC000535,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,65
+INC000536,"PO 4500089835 not released, cannot send to vendor",MM,KB-MM-03,approval_required,268
+INC000537,"GR not posting, says MM period is closed",MM,KB-MM-01,config_change,352
+INC000538,"cant issue material MAT-43733 to production order, not enough stock error",MM,KB-MM-02,user_guidance,64
+INC000539,Nightly background job Z_MRP_4 cancelled,BASIS,KB-BASIS-01,user_guidance,53
+INC000540,performance very slow in afternono for all users,OTHER,NOVEL,novel,222
+INC000541,unable to post invoice - period closed ofr company code 2000,FI,KB-FI-01,config_change,200
+INC000542,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,69
+INC000543,KI235 error when posting to GL 460400,CO,KB-CO-01,user_guidance,54
+INC000544,need new field added to purchase requisition report,OTHER,NOVEL,novel,182
+INC000545,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,49
+INC000546,"FB50 posting fails, fiscal period 006 not open",FI,KB-FI-01,config_change,323
+INC000547,"cant issue material MAT-37512 to production order ,not enough stock error",MM,KB-MM-02,user_guidance,45
+INC000548,"Sales order 17113866 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,190
+INC000549,stock shows in MMBE but goods issue saysd eficit,MM,KB-MM-02,user_guidance,32
+INC000550,Nightly abckground job Z_STOCK_6 cancelled,BASIS,KB-BASIS-01,user_guidance,34
+INC000551,customer did not receive invoice email,SD,KB-SD-03,user_guidance,32
+INC000552,"Sales order 18095973 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,109
+INC000553,request to change vendor bank details,OTHER,NOVEL,novel,197
+INC000554,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,195
+INC000555,runtime error ABPA dump in custom report Z_BILLING_7,BASIS,KB-BASIS-02,user_guidance,63
+INC000556,You are not authorized to use transaction VL02N,SEC,KB-SEC-01,approval_required,235
+INC000557,stock shows in MMBE but goods issue says defiict,MM,KB-MM-02,user_guidance,63
+INC000558,"Sales order 18070744 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,155
+INC000559,no price coming in sales order for material MAT-41710,SD,KB-SD-01,master_data,93
+INC000560,You are not authorized to use transaction ME21N,SEC,KB-SEC-01,approval_required,264
+INC000561,"Sales order 16234256 shows pricing error, mandtaory condition PR00 missing",SD,KB-SD-01,master_data,177
+INC000562,Invoice not printed for billing doc 90080045,SD,KB-SD-03,user_guidance,36
+INC000563,PO not printing because it isn ot released,MM,KB-MM-03,approval_required,245
+INC000564,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,71
+INC000565,Getting short dump when saving document,BASIS,KB-BASIS-02,user_guidance,49
+INC000566,unable to post invoice - period closed for company code 3100,FI,KB-FI-01,config_change,150
+INC000567,You are not authorized to use transaction VL02N,SEC,KB-SEC-01,approval_required,177
+INC000568,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,268
+INC000569,no price coming in sales order for material MAT-21288,SD,KB-SD-01,master_data,191
+INC000570,"debit and credit not matching, cannot post docuemnt",FI,KB-FI-02,user_guidance,31
+INC000571,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,59
+INC000572,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,172
+INC000573,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,131
+INC000574,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,267
+INC000575,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,31
+INC000576,"PO 4500032820 not release,d cannot send to vendor",MM,KB-MM-03,approval_required,142
+INC000577,KI235 error when posting to GL 429370,CO,KB-CO-01,user_guidance,48
+INC000578,period not open error when posting journal entry,FI,KB-FI-01,config_change,353
+INC000579,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,130
+INC000580,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,139
+INC000581,period not open error when posting journal entry,FI,KB-FI-01,config_change,363
+INC000582,request to hcange vendor bank details,OTHER,NOVEL,novel,475
+INC000583,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,65
+INC000584,request to change vendor bank details,OTHER,NOVEL,novel,201
+INC000585,Goods issue failing - deficit of unrestricted use stock for material MAT-47430,MM,KB-MM-02,user_guidance,54
+INC000586,authorization check failed for plant 1000,SEC,KB-SEC-01,approval_required,138
+INC000587,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,159
+INC000588,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,172
+INC000589,Goods issue failing - deficit of unrestricted use stock for material MAT-15563,MM,KB-MM-02,user_guidance,38
+INC000590,You are not authorized to use transaction ME21N,SEC,KB-SEC-01,approval_required,223
+INC000591,scheduled batch ojb did not run last night,BASIS,KB-BASIS-01,user_guidance,66
+INC000592,exchange rate wrongo n yesterday's documents,OTHER,NOVEL,novel,280
+INC000593,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,39
+INC000594,"PO 4500042468 not released, cannot send to vendor",MM,KB-MM-03,approval_required,152
+INC000595,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,281
+INC000596,"FB50 posting fails, fiscal period 004 not open",FI,KB-FI-01,config_change,298
+INC000597,Goods issue failing - deficit of unrestricted use stock for material MAT-52496,MM,KB-MM-02,user_guidance,50
+INC000598,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,279
+INC000599,period not open error when posting journal entry,FI,KB-FI-01,config_change,323
+INC000600,"cant issue material MAT-83159 to production order, not enough stock error",MM,KB-MM-02,user_guidance,62
+INC000601,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,37
+INC000602,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,39
+INC000603,no price coming in sales order for material MAT-95343,SD,KB-SD-01,master_data,164
+INC000604,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,338
+INC000605,stock shows in MMBE but goods isuse says deficit,MM,KB-MM-02,user_guidance,41
+INC000606,schedulde batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,45
+INC000607,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,83
+INC000608,"order on credit hold, urgent shipment tdoay",SD,KB-SD-02,approval_required,246
+INC000609,PO not printing because it is not released,MM,KB-MM-03,approval_required,248
+INC000610,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,64
+INC000611,price not determined for customer C7396,SD,KB-SD-01,master_data,157
+INC000612,"order on credit hold, rugent shipment today",SD,KB-SD-02,approval_required,120
+INC000613,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,124
+INC000614,"Cannot post vendor invoice in FB60, says posting period 004 2026 is not open",FI,KB-FI-01,config_change,148
+INC000615,exchange rate wrong on yesterdya's documents,OTHER,NOVEL,novel,428
+INC000616,"Cannot post vendor invoice in FB60, says posting period 001 2026 is not open",FI,KB-FI-01,config_change,261
+INC000617,"order on credit hold, urgen tshipment today",SD,KB-SD-02,approval_required,146
+INC000618,customer did not receive invoice email,SD,KB-SD-03,user_guidance,31
+INC000619,"credit limit exceeded for customer C9786, please release order",SD,KB-SD-02,approval_required,272
+INC000620,"access denied when opening ME21N, need access urgently",SEC,KB-SEC-01,approval_required,194
+INC000621,MIGO 261 error deficit of stock in storage location RM01,MM,KB-MM-02,user_guidance,69
+INC000622,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,57
+INC000623,"access denied when openign ME21N, need access urgently",SEC,KB-SEC-01,approval_required,263
+INC000624,"Cannot post vendor invoice in FB60, says posting period 006 2026 is not open",FI,KB-FI-01,config_change,161
+INC000625,authorization chekc failed for plant 1100,SEC,KB-SEC-01,approval_required,251
+INC000626,no price coming in sales order for material MAT-62028,SD,KB-SD-01,master_data,177
+INC000627,You are not authorized to use transaction VA01,SEC,KB-SEC-01,approval_required,109
+INC000628,authorization check failed for plant 1000,SEC,KB-SEC-01,approval_required,209
+INC000629,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,53
+INC000630,"billing output error, print not triggered",SD,KB-SD-03,user_guidance,43
+INC000631,price not determined for customer C3450,SD,KB-SD-01,master_data,146
+INC000632,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,32
+INC000633,Fiori launchpad tile missing after pugrade,OTHER,NOVEL,novel,199
+INC000634,runtime error ABAP dupm in custom report Z_MRP_2,BASIS,KB-BASIS-02,user_guidance,55
+INC000635,no price comign in sales order for material MAT-97591,SD,KB-SD-01,master_data,184
+INC000636,"IDoc ni status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,27
+INC000637,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,44
+INC000638,"job Z_AGING_9 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,44
+INC000639,Goods issue failing - deficit of unrestricted use stock for material MAT-80049,MM,KB-MM-02,user_guidance,41
+INC000640,Goods issue failing - deficit of unrestricted use stock for material MAT-45543,MM,KB-MM-02,user_guidance,50
+INC000641,authorization check failed for plant 1000,SEC,KB-SEC-01,approval_required,242
+INC000642,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,39
+INC000643,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,435
+INC000644,authorization check failed for plant 1000,SEC,KB-SEC-01,approval_required,254
+INC000645,MIGO goods receipt fails: posting only possible in periods 2026/001 and 2026/011,MM,KB-MM-01,config_change,285
+INC000646,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,57
+INC000647,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,60
+INC000648,Ngihtly background job Z_MRP_5 cancelled,BASIS,KB-BASIS-01,user_guidance,60
+INC000649,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,106
+INC000650,Goods issue failing - deficit of unrestricted use stock for material MAT-98610,MM,KB-MM-02,user_guidance,41
+INC000651,MIGO goods reecipt fails: posting only possible in periods 2026/010 and 2026/010,MM,KB-MM-01,config_change,220
+INC000652,unable to post invoice - period closed for company code 1000,FI,KB-FI-01,config_change,189
+INC000653,"Delivery not getting created, order 11496522 blocked for credit",SD,KB-SD-02,approval_required,222
+INC000654,csutomer did not receive invoice email,SD,KB-SD-03,user_guidance,31
+INC000655,"access denied whne opening FB60, need access urgently",SEC,KB-SEC-01,approval_required,164
+INC000656,unable to post inovice - period closed for company code 1000,FI,KB-FI-01,config_change,159
+INC000657,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,175
+INC000658,Getting short dmup when saving document,BASIS,KB-BASIS-02,user_guidance,51
+INC000659,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,69
+INC000660,request to change vendor bank dteails,OTHER,NOVEL,novel,323
+INC000661,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,47
+INC000662,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,45
+INC000663,scheduled batch job did not run last ngiht,BASIS,KB-BASIS-01,user_guidance,56
+INC000664,price not determined for customer C7312,SD,KB-SD-01,master_data,155
+INC000665,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,36
+INC000666,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,35
+INC000667,customer did not receive invoice meail,SD,KB-SD-03,user_guidance,58
+INC000668,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,69
+INC000669,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,48
+INC000670,need new field added to purchase requisition report,OTHER,NOVEL,novel,221
+INC000671,period not open error when posting journal entry,FI,KB-FI-01,config_change,375
+INC000672,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,141
+INC000673,Getting short dump when saving doucment,BASIS,KB-BASIS-02,user_guidance,33
+INC000674,"billing output error, print not triggered",SD,KB-SD-03,user_guidance,27
+INC000675,"credit limit exceeded for customer C6042, please release order",SD,KB-SD-02,approval_required,209
+INC000676,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,47
+INC000677,"debit an dcredit not matching, cannot post document",FI,KB-FI-02,user_guidance,42
+INC000678,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,231
+INC000679,"FB50 posting fails, fiscal period 004 not open",FI,KB-FI-01,config_change,356
+INC000680,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,66
+INC000681,MIGO goods receipt fails: posting only possible in periods 2026/011 and 2026/005,MM,KB-MM-01,config_change,264
+INC000682,"FB50 posting fails, fiscal period 010 not open",FI,KB-FI-01,config_change,351
+INC000683,Nightly background job Z_AGING_1 cancelled,BASIS,KB-BASIS-01,user_guidance,38
+INC000684,"Delivery not getting created, order 15616760 blocked for credit",SD,KB-SD-02,approval_required,223
+INC000685,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,53
+INC000686,customer did not receive invoice email,SD,KB-SD-03,user_guidance,47
+INC000687,price not determined for customer C7921,SD,KB-SD-01,master_data,123
+INC000688,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,225
+INC000689,You are not authorized to use transaction ME21N,SEC,KB-SEC-01,approval_required,279
+INC000690,no price coming i nsales order for material MAT-51799,SD,KB-SD-01,master_data,180
+INC000691,"debit and credit nto matching, cannot post document",FI,KB-FI-02,user_guidance,64
+INC000692,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,50
+INC000693,"Delivery not getting created, oredr 18863387 blocked for credit",SD,KB-SD-02,approval_required,166
+INC000694,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,400
+INC000695,performance very slow in afternoon for all users,OTHER,NOVEL,novel,352
+INC000696,unable to post invoice - period closed for company code 3100,FI,KB-FI-01,config_change,349
+INC000697,PO not printing because it is not released,MM,KB-MM-03,approval_required,126
+INC000698,"cant issue material MAT-25645 to production order, not enough stock error",MM,KB-MM-02,user_guidance,47
+INC000699,"job Z_STOCK_5 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,58
+INC000700,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,29
+INC000701,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,422
+INC000702,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,70
+INC000703,Goods issue failing - deficit of unrestricted use stock for material MAT-44482,MM,KB-MM-02,user_guidance,56
+INC000704,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,277
+INC000705,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,184
+INC000706,"FB50 posting fails, fiscal period 006 not open",FI,KB-FI-01,config_change,165
+INC000707,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,44
+INC000708,price not determined for customer C6652,SD,KB-SD-01,master_data,133
+INC000709,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,55
+INC000710,"job Z_BILLING_7 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,58
+INC000711,"PO 4500086590 not released, cannot send to vendor",MM,KB-MM-03,approval_required,234
+INC000712,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,62
+INC000713,need new field added to purchase requisition report,OTHER,NOVEL,novel,449
+INC000714,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,346
+INC000715,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,42
+INC000716,performance very slow in afternoon for all users,OTHER,NOVEL,novel,235
+INC000717,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,70
+INC000718,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,67
+INC000719,no price coming in sales order for material MAT-49171,SD,KB-SD-01,master_data,114
+INC000720,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,50
+INC000721,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,45
+INC000722,price not determined for customer C4383,SD,KB-SD-01,master_data,109
+INC000723,"credit limit exceeded for customer C5831, please release order",SD,KB-SD-02,approval_required,271
+INC000724,"no authorizatione rror, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,165
+INC000725,Goosd issue failing - deficit of unrestricted use stock for material MAT-67601,MM,KB-MM-02,user_guidance,60
+INC000726,KI235 error when posting to GL 459312,CO,KB-CO-01,user_guidance,34
+INC000727,authorization check failed for plant 2000,SEC,KB-SEC-01,approval_required,159
+INC000728,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,196
+INC000729,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,43
+INC000730,Goods issue failing - deficit of unrestricted use stock for material MAT-57402,MM,KB-MM-02,user_guidance,66
+INC000731,PO not printing because it is not released,MM,KB-MM-03,approval_required,163
+INC000732,exhcange rate wrong on yesterday's documents,OTHER,NOVEL,novel,284
+INC000733,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,60
+INC000734,You are not authorized to uset ransaction VL02N,SEC,KB-SEC-01,approval_required,124
+INC000735,"Delivery not getting created, order 17066949 blocked for credit",SD,KB-SD-02,approval_required,119
+INC000736,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,41
+INC000737,Nightly background job Z_BILLING_6 cancelled,BASIS,KB-BASIS-01,user_guidance,49
+INC000738,"PO 4500074932 not released, cannot send to vendor",MM,KB-MM-03,approval_required,284
+INC000739,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,50
+INC000740,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,28
+INC000741,no price coming in sales order for material MAT-15990,SD,KB-SD-01,master_data,147
+INC000742,"access denied when opening ME21N, need access urgently",SEC,KB-SEC-01,approval_required,176
+INC000743,"job Z_STOCK_5 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,32
+INC000744,need new field added to purchase requisition report,OTHER,NOVEL,novel,180
+INC000745,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,174
+INC000746,"FB50 posting fails, fiscal period0 02 not open",FI,KB-FI-01,config_change,259
+INC000747,Invoice not printed for billing doc 90058320,SD,KB-SD-03,user_guidance,69
+INC000748,"PO 4500015720 not released, cannot send to vendor",MM,KB-MM-03,approval_required,143
+INC000749,You are not authorized to use transaction VA01,SEC,KB-SEC-01,approval_required,191
+INC000750,"job Z_AGING_6 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,37
+INC000751,"no authorization error,n ew joiner cannot run reports",SEC,KB-SEC-01,approval_required,141
+INC000752,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,169
+INC000753,"FB50 posting fails, fiscal period 006 not open",FI,KB-FI-01,config_change,294
+INC000754,MIGO goods receipt fails: posting only possible in periods 2026/003a nd 2026/004,MM,KB-MM-01,config_change,353
+INC000755,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,181
+INC000756,"credit limit exceeded for customer C3876, please release order",SD,KB-SD-02,approval_required,164
+INC000757,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,398
+INC000758,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,369
+INC000759,performance very slow in afternoon for all users,OTHER,NOVEL,novel,238
+INC000760,performance very slow in afternoon for all users,OTHER,NOVEL,novel,208
+INC000761,"PO 4500044090 not released, cannot sen dto vendor",MM,KB-MM-03,approval_required,156
+INC000762,"FB50 posting fails, fiscal period 009 not open",FI,KB-FI-01,config_change,155
+INC000763,KI235 error when posting to GL 453840,CO,KB-CO-01,user_guidance,62
+INC000764,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,250
+INC000765,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,189
+INC000766,"EDI order failed, appilcation document not posted",INT,KB-INT-01,user_guidance,71
+INC000767,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,62
+INC000768,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,50
+INC000769,MIGO 261 error deficit of stock in storage location 0001,MM,KB-MM-02,user_guidance,38
+INC000770,price not determined for custoemr C2712,SD,KB-SD-01,master_data,131
+INC000771,Getting short dump when saving dcoument,BASIS,KB-BASIS-02,user_guidance,35
+INC000772,KI235 error when posting to GL 441580,CO,KB-CO-01,user_guidance,61
+INC000773,"job Z_MRP_1 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,50
+INC000774,PO not printing because it is not released,MM,KB-MM-03,approval_required,253
+INC000775,"access denied when opening VL02N, need cacess urgently",SEC,KB-SEC-01,approval_required,263
+INC000776,Nightly background job Z_MRP_4 cancelled,BASIS,KB-BASIS-01,user_guidance,52
+INC000777,MIGO 261 error deficit of stock in storage location RM01,MM,KB-MM-02,user_guidance,41
+INC000778,performance very slow in afternoon for all users,OTHER,NOVEL,novel,385
+INC000779,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,39
+INC000780,"order o ncredit hold, urgent shipment today",SD,KB-SD-02,approval_required,246
+INC000781,Invoice not printed for billing doc 90011671,SD,KB-SD-03,user_guidance,35
+INC000782,"Delivery not getting created, odrer 13038343 blocked for credit",SD,KB-SD-02,approval_required,273
+INC000783,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,434
+INC000784,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,30
+INC000785,period not open error when posting journal entry,FI,KB-FI-01,config_change,301
+INC000786,Fiori launchpad tile missing after upgrdae,OTHER,NOVEL,novel,337
+INC000787,"Sales order 12246226 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,126
+INC000788,"purchase order stuck in approval,r elease strategy pending",MM,KB-MM-03,approval_required,210
+INC000789,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,47
+INC000790,"cant issue material MAT-33489 to production order, not enough stock error",MM,KB-MM-02,user_guidance,27
+INC000791,Invoice not printed for billing doc 90057547,SD,KB-SD-03,user_guidance,47
+INC000792,"credit limit exceeded for customer C2352, please release order",SD,KB-SD-02,approval_required,266
+INC000793,Goods issue failing - deficit of unrestricted use stock for material MAT-58132,MM,KB-MM-02,user_guidance,42
+INC000794,customer did not receive invoice emial,SD,KB-SD-03,user_guidance,36
+INC000795,MIGO goods receipt fails: posting onyl possible in periods 2026/010 and 2026/001,MM,KB-MM-01,config_change,191
+INC000796,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,195
+INC000797,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,148
+INC000798,"cannot post goods movement, period error M7053",MM,KB-MM-01,config_change,195
+INC000799,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,38
+INC000800,"Delivery not getting created, order 17921564 blocked for credit",SD,KB-SD-02,approval_required,219
+INC000801,warehouse handhled scanner not connecting,OTHER,NOVEL,novel,446
+INC000802,exchange rate rwong on yesterday's documents,OTHER,NOVEL,novel,215
+INC000803,authorization check failed for plant 2000,SEC,KB-SEC-01,approval_required,287
+INC000804,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,134
+INC000805,"job Z_BILLING_3 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,61
+INC000806,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,162
+INC000807,"GR not posting,s ays MM period is closed",MM,KB-MM-01,config_change,272
+INC000808,"billing output errro, print not triggered",SD,KB-SD-03,user_guidance,29
+INC000809,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,44
+INC000810,system shows dump screen and program terminated,BASIS,KB-BASIS-02,user_guidance,71
+INC000811,"Sales order 12629952 shows pricing erorr, mandatory condition PR00 missing",SD,KB-SD-01,master_data,75
+INC000812,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,208
+INC000813,stock shows in MMBE but goods issues ays deficit,MM,KB-MM-02,user_guidance,42
+INC000814,You are not authorized to use transaction FB60,SEC,KB-SEC-01,approval_required,152
+INC000815,"cannot post goods movemen,t period error M7053",MM,KB-MM-01,config_change,167
+INC000816,no price ocming in sales order for material MAT-85303,SD,KB-SD-01,master_data,167
+INC000817,price not determined for customer C1363,SD,KB-SD-01,master_data,145
+INC000818,"access denied when opening VL02N, need access urgently",SEC,KB-SEC-01,approval_required,143
+INC000819,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,44
+INC000820,MIGO 261 error deficit of stock in storage location RM01,MM,KB-MM-02,user_guidance,52
+INC000821,PO not printing because it is not released,MM,KB-MM-03,approval_required,230
+INC000822,V0A1 order incomplete - pricing error,SD,KB-SD-01,master_data,188
+INC000823,customer did not receive invoice email,SD,KB-SD-03,user_guidance,32
+INC000824,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,48
+INC000825,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,188
+INC000826,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,58
+INC000827,"PO 4500051166 not released, cannot send to vendor",MM,KB-MM-03,approval_required,216
+INC000828,customer did not receive invoice email,SD,KB-SD-03,user_guidance,41
+INC000829,warehouse handhedl scanner not connecting,OTHER,NOVEL,novel,449
+INC000830,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,132
+INC000831,MIGO 261 error deficit of stock in storagel ocation RM01,MM,KB-MM-02,user_guidance,62
+INC000832,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,89
+INC000833,"Sales order 19483319 shows pricnig error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,175
+INC000834,"access denied when opening MIGO, need access urgently",SEC,KB-SEC-01,approval_required,170
+INC000835,cos tcentre missing error on journal entry,CO,KB-CO-01,user_guidance,64
+INC000836,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,323
+INC000837,unable to post invoice - period closed for company code 3100,FI,KB-FI-01,config_change,237
+INC000838,scheduled btach job did not run last night,BASIS,KB-BASIS-01,user_guidance,49
+INC000839,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,53
+INC000840,MIGO 261 error deficit of stock in storage location 0001,MM,KB-MM-02,user_guidance,44
+INC000841,request to change vendor bank dteails,OTHER,NOVEL,novel,346
+INC000842,"Sales order 13398598 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,125
+INC000843,"PO 4500091860 not released, cannot send to vendor",MM,KB-MM-03,approval_required,112
+INC000844,price not determined for customer C9040,SD,KB-SD-01,master_data,157
+INC000845,"Cannot post vendor invoice in FB60, says posting period 004 2026 is not open",FI,KB-FI-01,config_change,149
+INC000846,You are not authorized to use transaction VA01,SEC,KB-SEC-01,approval_required,132
+INC000847,"Sales order 19051026 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,82
+INC000848,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,64
+INC000849,"Sales order 12897321 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,141
+INC000850,no price coming in sales order for material MAT-79761,SD,KB-SD-01,master_data,113
+INC000851,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,201
+INC000852,"cant issue material MAT-13060 to production order, not enough tsock error",MM,KB-MM-02,user_guidance,39
+INC000853,"Sales order 15601917 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,125
+INC000854,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,30
+INC000855,Nightly background job Z_AGING_1 cancelled,BASIS,KB-BASIS-01,user_guidance,67
+INC000856,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,58
+INC000857,period not open error when posting journal entry,FI,KB-FI-01,config_change,236
+INC000858,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,185
+INC000859,"FB50 posting fails, fiscal period 011 not open",FI,KB-FI-01,config_change,364
+INC000860,"job Z_AGING_3 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,52
+INC000861,"Journal entry won't save,b alance in transaction currency error",FI,KB-FI-02,user_guidance,47
+INC000862,customer did not receive invoice email,SD,KB-SD-03,user_guidance,36
+INC000863,"Sales order 14946638 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,120
+INC000864,"Journal entry won't save, baalnce in transaction currency error",FI,KB-FI-02,user_guidance,48
+INC000865,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,241
+INC000866,unable to post invoice - period closed for company code 3100,FI,KB-FI-01,config_change,260
+INC000867,"access denied when opening VL02N, need access urgently",SEC,KB-SEC-01,approval_required,176
+INC000868,"Sales order 12234919 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,109
+INC000869,"Journal entry won't save, balance in transaction currencye rror",FI,KB-FI-02,user_guidance,43
+INC000870,Invoice not printed for billnig doc 90039820,SD,KB-SD-03,user_guidance,29
+INC000871,"crdeit limit exceeded for customer C2078, please release order",SD,KB-SD-02,approval_required,270
+INC000872,performance very slow in afternoon for all users,OTHER,NOVEL,novel,196
+INC000873,"job Z_AGING_3 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,50
+INC000874,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,60
+INC000875,request to change vendor bank edtails,OTHER,NOVEL,novel,213
+INC000876,price not determined for customer C1179,SD,KB-SD-01,master_data,187
+INC000877,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,60
+INC000878,"no authorization error, new joiner cannot runr eports",SEC,KB-SEC-01,approval_required,277
+INC000879,MIGO goods receipt fails: posting only possible in periods 2026/005 and 2026/002,MM,KB-MM-01,config_change,227
+INC000880,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,243
+INC000881,"IDoc in status 51, customer roder from EDI not created",INT,KB-INT-01,user_guidance,34
+INC000882,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,58
+INC000883,"PO 4500092032 not released, cannot send to vendor",MM,KB-MM-03,approval_required,207
+INC000884,authorization check failed for plant 2000,SEC,KB-SEC-01,approval_required,254
+INC000885,"credit limit exceeded for customer C7256, please release order",SD,KB-SD-02,approval_required,250
+INC000886,exchange rate wrong on yesterday's documetns,OTHER,NOVEL,novel,279
+INC000887,exchange rate wrong o nyesterday's documents,OTHER,NOVEL,novel,225
+INC000888,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,66
+INC000889,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,59
+INC000890,"access denied when opening VA01, need access urgently",SEC,KB-SEC-01,approval_required,137
+INC000891,Goods issue failing - deficit of unrestricted use stock for material MAT-59235,MM,KB-MM-02,user_guidance,66
+INC000892,authorization check failed for plant 2000,SEC,KB-SEC-01,approval_required,202
+INC000893,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,452
+INC000894,period not open error when posting journal entry,FI,KB-FI-01,config_change,282
+INC000895,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,162
+INC000896,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,47
+INC000897,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,212
+INC000898,warehoues handheld scanner not connecting,OTHER,NOVEL,novel,394
+INC000899,Goods issue failing - deficit of unrestricted use stock for material MAT-64782,MM,KB-MM-02,user_guidance,56
+INC000900,unable to post invoice - perio dclosed for company code 3100,FI,KB-FI-01,config_change,147
+INC000901,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,192
+INC000902,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,469
+INC000903,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,42
+INC000904,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,32
+INC000905,"job Z_AGING_3 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,33
+INC000906,no price coming in sales order for material MAT-30566,SD,KB-SD-01,master_data,82
+INC000907,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,67
+INC000908,request to change vendor bank details,OTHER,NOVEL,novel,329
+INC000909,Goods issue failing - deficit of unrestricted use stock for material MAT-94749,MM,KB-MM-02,user_guidance,33
+INC000910,KI235 error when posting to GL 476119,CO,KB-CO-01,user_guidance,46
+INC000911,PO not printign because it is not released,MM,KB-MM-03,approval_required,203
+INC000912,"Sales order 10858351 shwos pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,182
+INC000913,"job Z_BILLING_4 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,67
+INC000914,"PO 4500089819 not released, cannot send to vendor",MM,KB-MM-03,approval_required,151
+INC000915,"purchase order stuck in approval, release startegy pending",MM,KB-MM-03,approval_required,237
+INC000916,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,62
+INC000917,unable to post invoice - period closed for company code 2000,FI,KB-FI-01,config_change,326
+INC000918,no price coming in sales order for material MAT-51358,SD,KB-SD-01,master_data,104
+INC000919,VA0 1order incomplete - pricing error,SD,KB-SD-01,master_data,163
+INC000920,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,51
+INC000921,unable to post invoice - period closed for company code 3100,FI,KB-FI-01,config_change,320
+INC000922,KI235 error when posting to GL 412393,CO,KB-CO-01,user_guidance,27
+INC000923,Goods issue failing - deficit of unrestricted use stock for material MAT-59853,MM,KB-MM-02,user_guidance,58
+INC000924,"Delivery not getting created, order 10510657 blocked for credit",SD,KB-SD-02,approval_required,224
+INC000925,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,39
+INC000926,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,291
+INC000927,PO not printing because it is no treleased,MM,KB-MM-03,approval_required,197
+INC000928,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,50
+INC000929,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,68
+INC000930,"PO 4500003628 not released, cannot send to vendor",MM,KB-MM-03,approval_required,208
+INC000931,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,39
+INC000932,customer did not receive invoice email,SD,KB-SD-03,user_guidance,63
+INC000933,PO not printing because it is not released,MM,KB-MM-03,approval_required,240
+INC000934,performance very slow in afternoon for all users,OTHER,NOVEL,novel,441
+INC000935,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,392
+INC000936,period not open error when posting journal entry,FI,KB-FI-01,config_change,280
+INC000937,pricen ot determined for customer C9104,SD,KB-SD-01,master_data,183
+INC000938,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,43
+INC000939,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,139
+INC000940,Nightly background job Z_BILLING_1 cancelled,BASIS,KB-BASIS-01,user_guidance,29
+INC000941,no price coming in sales order for material MAT-82525,SD,KB-SD-01,master_data,119
+INC000942,"Cannot post vendor invoice in FB60, says posting period 011 2026 is not open",FI,KB-FI-01,config_change,316
+INC000943,request to change vendor bank details,OTHER,NOVEL,novel,195
+INC000944,"PO 4500002901 not released, cannot send to venodr",MM,KB-MM-03,approval_required,145
+INC000945,stock shows in MMBE but goosd issue says deficit,MM,KB-MM-02,user_guidance,54
+INC000946,Invoice not printed for billing doc 90076372,SD,KB-SD-03,user_guidance,70
+INC000947,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,173
+INC000948,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,198
+INC000949,"FB50 posting fails, fiscal peroid 009 not open",FI,KB-FI-01,config_change,201
+INC000950,Invioce not printed for billing doc 90051194,SD,KB-SD-03,user_guidance,70
+INC000951,performance very slow in afternoon for all users,OTHER,NOVEL,novel,426
+INC000952,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,165
+INC000953,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,46
+INC000954,"FB50 posting fails, fiscal period 008 not open",FI,KB-FI-01,config_change,149
+INC000955,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,127
+INC000956,"no authorization error, new joiner canont run reports",SEC,KB-SEC-01,approval_required,211
+INC000957,performance very slow in afternoon fo rall users,OTHER,NOVEL,novel,374
+INC000958,"IDoc in status 51, custoemr order from EDI not created",INT,KB-INT-01,user_guidance,61
+INC000959,period not open error when postin gjournal entry,FI,KB-FI-01,config_change,319
+INC000960,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,57
+INC000961,"PO 4500046514 not released, cannot send to vendor",MM,KB-MM-03,approval_required,131
+INC000962,MIGO 261 error deficit of stock in storage location RM01,MM,KB-MM-02,user_guidance,47
+INC000963,"FB50 posting fails, fiscal peroid 004 not open",FI,KB-FI-01,config_change,347
+INC000964,You are not authorized to use transaction ME21N,SEC,KB-SEC-01,approval_required,115
+INC000965,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,97
+INC000966,need new field added to purchase requisition report,OTHER,NOVEL,novel,345
+INC000967,"cannot opst goods movement, period error M7053",MM,KB-MM-01,config_change,260
+INC000968,Goods issue failing - deficit of unrestricted use sotck for material MAT-68718,MM,KB-MM-02,user_guidance,39
+INC000969,"G Rnot posting, says MM period is closed",MM,KB-MM-01,config_change,258
+INC000970,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,463
+INC000971,"access denied when opening ME21N, need access urgently",SEC,KB-SEC-01,approval_required,212
+INC000972,"FB50 posting fails, fiscal period 010 not open",FI,KB-FI-01,config_change,287
+INC000973,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,53
+INC000974,"PO 4500060226 not released, cannot send to vendor",MM,KB-MM-03,approval_required,242
+INC000975,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,57
+INC000976,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,354
+INC000977,MIGO 261 error deifcit of stock in storage location 0001,MM,KB-MM-02,user_guidance,35
+INC000978,"Cannot post vendor invoice in FB60, says posting period 005 2026 is not open",FI,KB-FI-01,config_change,159
+INC000979,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,39
+INC000980,Goods issue failing - deficit of unrestricted use stock for material MAT-92018,MM,KB-MM-02,user_guidance,50
+INC000981,"Cannot psot vendor invoice in FB60, says posting period 003 2026 is not open",FI,KB-FI-01,config_change,265
+INC000982,price not determined for customer C2743,SD,KB-SD-01,master_data,171
+INC000983,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,376
+INC000984,scheduled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,56
+INC000985,MIGO goods receipt fails: posting only possible in periods 2026/001 and 2026/002,MM,KB-MM-01,config_change,331
+INC000986,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,55
+INC000987,"Sales order 11181845 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,87
+INC000988,price not determined for customer C1853,SD,KB-SD-01,master_data,116
+INC000989,"IDoc in status 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,62
+INC000990,"GR not posting, says MM peirod is closed",MM,KB-MM-01,config_change,350
+INC000991,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,228
+INC000992,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,30
+INC000993,Fiori launchpad tile missing after pugrade,OTHER,NOVEL,novel,295
+INC000994,performance very slow in afternoon for all users,OTHER,NOVEL,novel,431
+INC000995,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,65
+INC000996,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,43
+INC000997,Invoice not printed for billing doc 90000067,SD,KB-SD-03,user_guidance,55
+INC000998,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,389
+INC000999,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,62
+INC001000,no price coming in sales order for material MAT-67055,SD,KB-SD-01,master_data,143
+INC001001,"order on credit hold, urgen tshipment today",SD,KB-SD-02,approval_required,251
+INC001002,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,73
+INC001003,"no authorization error, new joiner cannot run repotrs",SEC,KB-SEC-01,approval_required,222
+INC001004,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,163
+INC001005,period not open error when posting journal entry,FI,KB-FI-01,config_change,177
+INC001006,"job Z_BILLING_6 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,43
+INC001007,system shows dump screen and program terminated,BASIS,KB-BASIS-02,user_guidance,28
+INC001008,"credit limit exceeded for customer C3321, please release order",SD,KB-SD-02,approval_required,199
+INC001009,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,181
+INC001010,PO not printing because it is notr eleased,MM,KB-MM-03,approval_required,111
+INC001011,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,79
+INC001012,"GR not posting, says MM period is closed",MM,KB-MM-01,config_change,207
+INC001013,MIGO 261 error deficit of stock ins torage location 0002,MM,KB-MM-02,user_guidance,41
+INC001014,"GR not posting, says MM period is closed",MM,KB-MM-01,config_change,245
+INC001015,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,233
+INC001016,"billing output error, print not triggered",SD,KB-SD-03,user_guidance,47
+INC001017,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,27
+INC001018,scheduled batc hjob did not run last night,BASIS,KB-BASIS-01,user_guidance,28
+INC001019,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,33
+INC001020,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,41
+INC001021,You are not authorized to use transaction VL02N,SEC,KB-SEC-01,approval_required,193
+INC001022,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,211
+INC001023,unable to post invoice - period closed for company code 1000,FI,KB-FI-01,config_change,343
+INC001024,PO not printing because it is not released,MM,KB-MM-03,approval_required,164
+INC001025,You are not authorized to use transaction VL02N,SEC,KB-SEC-01,approval_required,156
+INC001026,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,56
+INC001027,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,263
+INC001028,customer did not receive invoice email,SD,KB-SD-03,user_guidance,31
+INC001029,interface error: inbound orders not posting,INT,KB-INT-01,user_guidance,71
+INC001030,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,268
+INC001031,MIGO 261 error deficit of stock in storage location RM01,MM,KB-MM-02,user_guidance,39
+INC001032,PO not printing because it is not released,MM,KB-MM-03,approval_required,109
+INC001033,system shows dump screen and program terminated,BASIS,KB-BASIS-02,user_guidance,46
+INC001034,"credit limit exceeded for customer C2217, please release order",SD,KB-SD-02,approval_required,279
+INC001035,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,70
+INC001036,Goods issue failing - deficit of unrestricted use stock for material MAT-75264,MM,KB-MM-02,user_guidance,40
+INC001037,PO not printing because it is not released,MM,KB-MM-03,approval_required,148
+INC001038,authorization check failed for plant 1000,SEC,KB-SEC-01,approval_required,150
+INC001039,You are not authorized to use transaction ME21N,SEC,KB-SEC-01,approval_required,230
+INC001040,"Sales order 19533494 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,85
+INC001041,"PO 4500001489 not released, cannot send to vendor",MM,KB-MM-03,approval_required,222
+INC001042,"job Z_STOCK_7 failed in SM37 ,reports not generated",BASIS,KB-BASIS-01,user_guidance,68
+INC001043,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,59
+INC001044,"Cannot post vendor invoice in FB60, says posting period 001 2026 is not open",FI,KB-FI-01,config_change,255
+INC001045,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,35
+INC001046,"Cannot post vendor invoice in FB60, says posting period 007 2026 is not open",FI,KB-FI-01,config_change,316
+INC001047,warehouse handheld scanner not connecting,OTHER,NOVEL,novel,434
+INC001048,price not determined for customer C2778,SD,KB-SD-01,master_data,153
+INC001049,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,131
+INC001050,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,66
+INC001051,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,55
+INC001052,"access denied when opening VL02N, need access urgently",SEC,KB-SEC-01,approval_required,261
+INC001053,Nightly background job Z_MRP_4 cancelled,BASIS,KB-BASIS-01,user_guidance,35
+INC001054,"IDoc ins tatus 51, customer order from EDI not created",INT,KB-INT-01,user_guidance,36
+INC001055,schdeuled batch job did not run last night,BASIS,KB-BASIS-01,user_guidance,53
+INC001056,Goods issue failing - deficit of unrestricted use stock for material MAT-73017,MM,KB-MM-02,user_guidance,40
+INC001057,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,64
+INC001058,"FB50 posting fails, fiscal period 002 not open",FI,KB-FI-01,config_change,305
+INC001059,Nightly background job Z_AGING_8 cancelled,BASIS,KB-BASIS-01,user_guidance,37
+INC001060,"job Z_BILLING_2 failed in SM37, reports not generated",BASIS,KB-BASIS-01,user_guidance,59
+INC001061,exchange rate wrong on yesterdays' documents,OTHER,NOVEL,novel,196
+INC001062,system shows dump screen and program terminated,BASIS,KB-BASIS-02,user_guidance,71
+INC001063,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,50
+INC001064,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,47
+INC001065,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,43
+INC001066,"Cannot post vendor invoice in FB60, says posting period 003 2026 is not open",FI,KB-FI-01,config_change,196
+INC001067,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,174
+INC001068,need new field added to purchase requisition report,OTHER,NOVEL,novel,384
+INC001069,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,28
+INC001070,"Expense posting asks for cost center, account requires sasignment to CO object",CO,KB-CO-01,user_guidance,42
+INC001071,"ED Iorder failed, application document not posted",INT,KB-INT-01,user_guidance,44
+INC001072,"IDoc in status 51 ,customer order from EDI not created",INT,KB-INT-01,user_guidance,69
+INC001073,You are not authorized to use transactino VA01,SEC,KB-SEC-01,approval_required,239
+INC001074,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,65
+INC001075,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,151
+INC001076,"credit limit exceeded for customer C8400, please release order",SD,KB-SD-02,approval_required,287
+INC001077,intefrace error: inbound orders not posting,INT,KB-INT-01,user_guidance,58
+INC001078,"no authorization error, new joiner canont run reports",SEC,KB-SEC-01,approval_required,130
+INC001079,"cant issue material MAT-45203 to productino order, not enough stock error",MM,KB-MM-02,user_guidance,65
+INC001080,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,37
+INC001081,You are not authorized to use transaction VA01,SEC,KB-SEC-01,approval_required,208
+INC001082,price not determined for customer C4136,SD,KB-SD-01,master_data,136
+INC001083,Ngihtly background job Z_AGING_7 cancelled,BASIS,KB-BASIS-01,user_guidance,65
+INC001084,Goods issue failing - deficit of unrestricted use stock for material MAT-80730,MM,KB-MM-02,user_guidance,46
+INC001085,warehouse handheld scanner not cnonecting,OTHER,NOVEL,novel,414
+INC001086,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,60
+INC001087,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,56
+INC001088,system shows dump screen and program termniated,BASIS,KB-BASIS-02,user_guidance,54
+INC001089,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,52
+INC001090,MIGO 261 error deficit of stock in storage location RM01,MM,KB-MM-02,user_guidance,70
+INC001091,stock shows in MMBE but goods issues ays deficit,MM,KB-MM-02,user_guidance,68
+INC001092,MIGO 261 error deficit of stock in storage location 0002,MM,KB-MM-02,user_guidance,62
+INC001093,"access denied when opening VA01, need access urgently",SEC,KB-SEC-01,approval_required,247
+INC001094,"cant issue material MAT-22831 to production order, not enough stock error",MM,KB-MM-02,user_guidance,59
+INC001095,Goods issue failing - deficit of unrestricted use stock for mtaerial MAT-71904,MM,KB-MM-02,user_guidance,40
+INC001096,"EDI order failed, application document not posted",INT,KB-INT-01,user_guidance,57
+INC001097,"purchase order stuck in approval, release strategy pending",MM,KB-MM-03,approval_required,220
+INC001098,KI235 error when posting to GL 496537,CO,KB-CO-01,user_guidance,50
+INC001099,Nightly background job Z_BILLING_8 cancelled,BASIS,KB-BASIS-01,user_guidance,70
+INC001100,"PO 4500060488 not released, cannot send to vendor",MM,KB-MM-03,approval_required,219
+INC001101,"access denied wheno pening VL02N, need access urgently",SEC,KB-SEC-01,approval_required,153
+INC001102,period not open errorw hen posting journal entry,FI,KB-FI-01,config_change,236
+INC001103,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,368
+INC001104,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,160
+INC001105,PO not printing because it is not released,MM,KB-MM-03,approval_required,243
+INC001106,stock shows in MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,63
+INC001107,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,45
+INC001108,no price coming in sales order for material MAT-50536,SD,KB-SD-01,master_data,190
+INC001109,"billing output error, print not triggered",SD,KB-SD-03,user_guidance,39
+INC001110,"Cannot post vendor invoice in FB60, says posting period 009 2026 is not oepn",FI,KB-FI-01,config_change,268
+INC001111,KI235 error when posting to GL 425802,CO,KB-CO-01,user_guidance,31
+INC001112,You are not authorized to use transaction VL02N,SEC,KB-SEC-01,approval_required,149
+INC001113,"Cannot post vendor invoice in FB60, says posting period 007 2026 is not open",FI,KB-FI-01,config_change,151
+INC001114,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,30
+INC001115,"Sales order 17592183 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,154
+INC001116,"job Z_BILLING_5 failed in SM37, reports not genearted",BASIS,KB-BASIS-01,user_guidance,68
+INC001117,"order on credit hold, urgent hsipment today",SD,KB-SD-02,approval_required,192
+INC001118,Goods issue failing - defiict of unrestricted use stock for material MAT-89105,MM,KB-MM-02,user_guidance,55
+INC001119,performance very slow in afternoon for all users,OTHER,NOVEL,novel,399
+INC001120,interface error: inobund orders not posting,INT,KB-INT-01,user_guidance,30
+INC001121,MIGO goods receipt fails: posting only possible in periods 2026/005 and 2026/004,MM,KB-MM-01,config_change,346
+INC001122,price not determined fo rcustomer C9523,SD,KB-SD-01,master_data,85
+INC001123,"Delivery not getting created, order 15911101 blocked for credit",SD,KB-SD-02,approval_required,221
+INC001124,"Cannot post vendor invoice in F6B0, says posting period 003 2026 is not open",FI,KB-FI-01,config_change,352
+INC001125,Goods issue failing - deficit of unrestricted use stock for material MAT-78039,MM,KB-MM-02,user_guidance,54
+INC001126,"Expnese posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,46
+INC001127,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,93
+INC001128,customer did not receive invoice email,SD,KB-SD-03,user_guidance,38
+INC001129,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,31
+INC001130,customer did not receive invoice email,SD,KB-SD-03,user_guidance,37
+INC001131,You are not authorzied to use transaction FB60,SEC,KB-SEC-01,approval_required,171
+INC001132,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,260
+INC001133,"Journal entry won't save, balance in transaction currency error",FI,KB-FI-02,user_guidance,51
+INC001134,request to change vendor bank details,OTHER,NOVEL,novel,184
+INC001135,period not open error when posting journal entry,FI,KB-FI-01,config_change,220
+INC001136,"Cannot post vendor invoice in FB60, says posting period 012 2026 is noto pen",FI,KB-FI-01,config_change,332
+INC001137,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,59
+INC001138,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,70
+INC001139,Goods issue failing - deficit of unrestricted use sotck for material MAT-60735,MM,KB-MM-02,user_guidance,66
+INC001140,"Sales order 14874545 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,94
+INC001141,performance very slow in afternoon for all users,OTHER,NOVEL,novel,247
+INC001142,"credit limit exceeded for customer C4603, plesae release order",SD,KB-SD-02,approval_required,278
+INC001143,"Delivery not getting created, order 18170611 blocked for credit",SD,KB-SD-02,approval_required,233
+INC001144,KI235 error when posting to GL 469367,CO,KB-CO-01,user_guidance,55
+INC001145,period not open error when posting journal entry,FI,KB-FI-01,config_change,355
+INC001146,runtime error ABAP dump in custom report Z_AIGNG_2,BASIS,KB-BASIS-02,user_guidance,52
+INC001147,stock showsi n MMBE but goods issue says deficit,MM,KB-MM-02,user_guidance,37
+INC001148,no price coming in sales order for material MAT-67445,SD,KB-SD-01,master_data,189
+INC001149,"GR not posting, says MM period is closed",MM,KB-MM-01,config_change,342
+INC001150,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,414
+INC001151,period not open error when posting journal entry,FI,KB-FI-01,config_change,271
+INC001152,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,328
+INC001153,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,263
+INC001154,"Cannot post vendor invoice in FB60, says posting period 011 2026 is not open",FI,KB-FI-01,config_change,191
+INC001155,"Delivery not getting creatde, order 14053446 blocked for credit",SD,KB-SD-02,approval_required,154
+INC001156,no price coming in sales order for material MAT-43545,SD,KB-SD-01,master_data,126
+INC001157,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,213
+INC001158,"order on credith old, urgent shipment today",SD,KB-SD-02,approval_required,284
+INC001159,customer did not receive invoicee mail,SD,KB-SD-03,user_guidance,65
+INC001160,period not open error when posting journa lentry,FI,KB-FI-01,config_change,354
+INC001161,"EDI order failed, application odcument not posted",INT,KB-INT-01,user_guidance,39
+INC001162,period not open error when posting juornal entry,FI,KB-FI-01,config_change,324
+INC001163,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,82
+INC001164,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,98
+INC001165,Fiori launchpad tile missing after upgrade,OTHER,NOVEL,novel,324
+INC001166,"no authorization error, new joiner cannot run reports",SEC,KB-SEC-01,approval_required,275
+INC001167,"Delivery not getting created, order 14538167 blocked for credit",SD,KB-SD-02,approval_required,268
+INC001168,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,31
+INC001169,"order on credit hold, urgent shipment toady",SD,KB-SD-02,approval_required,170
+INC001170,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,158
+INC001171,"cant issue material MAT-35429 to production order, not enough stock error",MM,KB-MM-02,user_guidance,61
+INC001172,cost centre missing error on journal entry,CO,KB-CO-01,user_guidance,53
+INC001173,price not determined for customer C7460,SD,KB-SD-01,master_data,81
+INC001174,Goods issue failing - deficit of unrestricted use stock for material MAT-45503,MM,KB-MM-02,user_guidance,30
+INC001175,VA01 order incomplete - pricing error,SD,KB-SD-01,master_data,170
+INC001176,performance very slwo in afternoon for all users,OTHER,NOVEL,novel,214
+INC001177,Goods issue failing - deficit of unrestricted use stock for material MAT-43818,MM,KB-MM-02,user_guidance,39
+INC001178,"cant isseu material MAT-86108 to production order, not enough stock error",MM,KB-MM-02,user_guidance,44
+INC001179,Nightly background job Z_TSOCK_4 cancelled,BASIS,KB-BASIS-01,user_guidance,53
+INC001180,performance very slow in afternoon for all users,OTHER,NOVEL,novel,197
+INC001181,period not open error when posting journal entry,FI,KB-FI-01,config_change,163
+INC001182,KI235 error when posting to GL 456641,CO,KB-CO-01,user_guidance,68
+INC001183,F5702 balance not zero when posting,FI,KB-FI-02,user_guidance,57
+INC001184,request to change vendor bank details,OTHER,NOVEL,novel,239
+INC001185,system shows dump screen and program terminated,BASIS,KB-BASIS-02,user_guidance,38
+INC001186,PO not printing because it is not released,MM,KB-MM-03,approval_required,164
+INC001187,"debit and credit not matching, cannot post document",FI,KB-FI-02,user_guidance,38
+INC001188,VA01 oredr incomplete - pricing error,SD,KB-SD-01,master_data,159
+INC001189,"Sales order 10199596 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,155
+INC001190,"Cannot post evndor invoice in FB60, says posting period 007 2026 is not open",FI,KB-FI-01,config_change,320
+INC001191,authorization check failed for plant 1100,SEC,KB-SEC-01,approval_required,206
+INC001192,PO not printing because it is notr eleased,MM,KB-MM-03,approval_required,158
+INC001193,price not determined for customer C6461,SD,KB-SD-01,master_data,177
+INC001194,exchange rate wrong on yesterday's documents,OTHER,NOVEL,novel,385
+INC001195,"Sales order 16273082 shows pricing error, mandatory condition PR00 missing",SD,KB-SD-01,master_data,118
+INC001196,performance very slow in afternoon for all users,OTHER,NOVEL,novel,255
+INC001197,Goods issue failing - deficit of unrestricted use stock for material MAT-29351,MM,KB-MM-02,user_guidance,57
+INC001198,"Expense posting asks for cost center, account requires assignment to CO object",CO,KB-CO-01,user_guidance,44
+INC001199,performance very slow ina fternoon for all users,OTHER,NOVEL,novel,466
+INC001200,"order on credit hold, urgent shipment today",SD,KB-SD-02,approval_required,199
